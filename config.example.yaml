@@ -1,0 +1,3 @@
+hubstudio:
+  api_base_url: "http://127.0.0.1:YOUR_PORT"
+  environment_id: "YOUR_ENVIRONMENT_ID"
